@@ -1,0 +1,96 @@
+<div class="landing-container">
+  <!-- ===== Market Ticker ===== -->
+  <div class="ticker-container">
+    <div class="ticker">
+      <!-- First copy of ticker items -->
+      <div class="ticker-item" *ngFor="let item of marketData">
+        <span class="symbol">{{ item.symbol }}</span>
+        <span class="price">{{ item.price }}</span>
+        <span
+          [ngClass]="{'positive': item.changePercent.startsWith('+'), 'negative': item.changePercent.startsWith('-')}">
+          {{ item.changePercent }} ({{ item.changeValue }})
+        </span>
+      </div>
+
+      <!-- Second copy of ticker items (duplicate for infinite scroll) -->
+      <div class="ticker-item" *ngFor="let item of marketData">
+        <span class="symbol">{{ item.symbol }}</span>
+        <span class="price">{{ item.price }}</span>
+        <span
+          [ngClass]="{'positive': item.changePercent.startsWith('+'), 'negative': item.changePercent.startsWith('-')}">
+          {{ item.changePercent }} ({{ item.changeValue }})
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Welcome Section -->
+  <div class="welcome">
+    <h2 *ngIf="userName">Hi {{ userName }}, Welcome back to TradeWatch!</h2>
+  </div>
+
+  <!-- Main content: left (profile/account) & right (news) -->
+  <div class="main-content">
+
+    <!-- Left Column -->
+    <div class="left-column">
+
+      <!-- Profile Stats -->
+      <div class="profile-card">
+        <section class="stats-section">
+          <h3>Your Profile</h3>
+          <div class="stats-grid-expanded">
+            <div class="stat-card" *ngFor="let stat of profileStats">
+              <h4>{{ stat.title }}</h4>
+              <p>{{ stat.value }}</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="watchlist-card">
+        <h3>Your Watchlist</h3>
+        <table class="table table-striped watchlist-table">
+          <thead>
+            <tr>
+              <th>Instrument ID</th>
+              <th>Description</th>
+              <th>Ask Price</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let item of watchlist">
+              <td>{{ item.instrumentId }}</td>
+              <td>{{ item.description }}</td>
+              <td>{{ item.askPrice }}</td>
+              <td>
+                <button class="btn btn-danger btn-sm" (click)="removeInstrument(item.instrumentId)">
+                  ❌ Remove
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+
+    </div>
+
+    <!-- Right Column -->
+    <div class="right-column">
+      <!-- Market News -->
+      <section class="news-section">
+        <h3>Latest Market News</h3>
+        <div class="news-list">
+          <div class="news-item" *ngFor="let news of newsArticles">
+            <img *ngIf="news.urlToImage" [src]="news.urlToImage" alt="News" class="news-image">
+            <div class="news-content">
+              <a [href]="news.link" target="_blank" class="news-title">{{ news.title }}</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,42 @@
+<div class="advisor-container">
+  <!-- Floating button -->
+  <button class="advisor-bubble" (click)="toggleAdvisor()" tabindex="0" aria-label="Open advisor" type="button">
+    <mat-icon>trending_up</mat-icon>
+  </button>
+
+  <!-- Advisor window -->
+  <div class="advisor-window" [class.open]="isOpen">
+    <div class="advisor-header">
+      <h3>Robo Advisor</h3>
+      <button mat-icon-button (click)="toggleAdvisor()">
+        <mat-icon>close</mat-icon>
+      </button>
+    </div>
+
+    <div class="advisor-body">
+      <div *ngIf="recommendations; else noData">
+        <div class="summary">
+          <p><strong>Net Worth:</strong> {{ recommendations.net_worth }}</p>
+        </div>
+
+        <h4>Orders</h4>
+        <div *ngFor="let order of recommendations.orders" class="message bot">
+          <span class="side" [class.buy]="order.side === 'BUY'" [class.sell]="order.side === 'SELL'">
+            {{ order.side }}
+          </span>
+          {{ order.quantity }} × {{ order.instrumentId }}
+        </div>
+      </div>
+
+      <ng-template #noData>
+        <div class="message bot">Click below to get recommendations.</div>
+      </ng-template>
+    </div>
+
+    <div class="advisor-footer">
+      <button mat-raised-button color="primary" (click)="fetchRecommendations(clientId)">
+        Get Recommendations
+      </button>
+    </div>
+  </div>
+</div>

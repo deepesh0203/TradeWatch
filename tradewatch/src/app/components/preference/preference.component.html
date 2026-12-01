@@ -1,0 +1,58 @@
+<div class="container">
+  <h2>Investment Preferences</h2>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+    <mat-form-field appearance="fill">
+      <mat-label>Investment Purpose</mat-label>
+      <input matInput formControlName="investmentPurpose" />
+      <mat-error *ngIf="form.controls['investmentPurpose'].hasError('required')">
+        Investment Purpose is required.
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Risk Tolerance</mat-label>
+      <mat-select formControlName="riskTolerance">
+        <mat-option *ngFor="let option of riskTolerances" [value]="option">{{ option }}</mat-option>
+      </mat-select>
+      <mat-error *ngIf="form.controls['riskTolerance'].hasError('required')">
+        Risk Tolerance is required.
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Income Category</mat-label>
+      <mat-select formControlName="incomeCategory">
+        <mat-option *ngFor="let option of incomeCategories" [value]="option">{{ option }}</mat-option>
+      </mat-select>
+      <mat-error *ngIf="form.controls['incomeCategory'].hasError('required')">
+        Income Category is required.
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Length of Investment</mat-label>
+      <mat-select formControlName="lengthOfInvestment">
+        <mat-option *ngFor="let option of investmentLengths" [value]="option">{{ option }}</mat-option>
+      </mat-select>
+      <mat-error *ngIf="form.controls['lengthOfInvestment'].hasError('required')">
+        Length of Investment is required.
+      </mat-error>
+    </mat-form-field>
+
+    <mat-checkbox formControlName="acceptedTerms">
+      I accept the Robo-Advisor terms and conditions.
+    </mat-checkbox>
+
+    <div class="form-actions">
+      <button mat-raised-button color="primary" type="submit" [disabled]="form.invalid || isSubmitDisabled">
+        Submit
+      </button>
+      <button mat-raised-button color="warn" type="button" (click)="onCancel()">
+        Cancel
+      </button>
+    </div>
+
+  </form>
+</div>

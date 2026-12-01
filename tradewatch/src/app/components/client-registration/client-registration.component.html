@@ -1,0 +1,114 @@
+<div class="auth-page">
+  <div class="auth-container mat-elevation-z4">
+    <h2>Sign Up</h2>
+
+    <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
+
+          <!-- Name -->
+      <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Name</mat-label>
+    <input matInput type="text" formControlName="name">
+    <mat-error *ngIf="registrationForm.get('name')?.hasError('required')">
+      Name is required
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('name')?.hasError('minlength')">
+      Name must be at least 2 characters
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('name')?.hasError('invalidName')">
+      Name must contain only letters and spaces
+    </mat-error>
+    </mat-form-field>
+
+      <!-- Email -->
+    <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Email</mat-label>
+    <input matInput type="email" formControlName="email">
+    <mat-error *ngIf="registrationForm.get('email')?.hasError('required')">
+      Email is required
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('email')?.hasError('email')">
+      Invalid email
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('email')?.hasError('emailTaken')">
+      This email is already associated with a user
+    </mat-error>
+  </mat-form-field>
+
+
+      <!-- Password -->
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Password</mat-label>
+    <input matInput [type]="hidePassword ? 'password' : 'text'" formControlName="password">
+    <button mat-icon-button matSuffix type="button" (click)="hidePassword = !hidePassword">
+      <mat-icon>{{hidePassword ? 'visibility_off' : 'visibility'}}</mat-icon>
+    </button>
+    <mat-error *ngIf="registrationForm.get('password')?.hasError('required')">
+      Password is required
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('password')?.hasError('minlength')">
+      Password must be at least 8 characters
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('password')?.hasError('weakPassword')">
+      Password must contain letters, numbers, and symbols
+    </mat-error>
+  </mat-form-field>
+
+
+      <!-- Confirm Password -->
+    <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Confirm Password</mat-label>
+    <input matInput [type]="hideConfirmPassword ? 'password' : 'text'" formControlName="confirmPassword">
+    <button mat-icon-button matSuffix type="button" (click)="hideConfirmPassword = !hideConfirmPassword">
+      <mat-icon>{{hideConfirmPassword ? 'visibility_off' : 'visibility'}}</mat-icon>
+    </button>
+    <mat-error *ngIf="registrationForm.get('confirmPassword')?.hasError('mismatch')">
+      Passwords do not match
+    </mat-error>
+    <mat-error *ngIf="registrationForm.get('confirmPassword')?.hasError('required')">
+      Confirm Password is required
+    </mat-error>
+  </mat-form-field>
+
+      <!-- Country -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Country of Registration</mat-label>
+        <mat-select formControlName="country" (selectionChange)="onCountryChange()">
+          <mat-option *ngFor="let c of countries" [value]="c.code">
+            {{ c.name }}
+          </mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <!-- Identification -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>
+          {{ registrationForm.get('country')?.value === 'US' ? 'SSN' :
+            registrationForm.get('country')?.value === 'IN' ? 'Aadhaar' : 'Identification Number' }}
+        </mat-label>
+        <input matInput type="text" formControlName="identification">
+      </mat-form-field>
+
+      <!-- Postal Code -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Postal Code</mat-label>
+        <input matInput type="text" formControlName="postalCode">
+      </mat-form-field>
+
+      <!-- DOB -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Date of Birth</mat-label>
+        <input matInput [matDatepicker]="picker" formControlName="dob">
+        <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+        <mat-datepicker #picker></mat-datepicker>
+        <mat-error *ngIf="registrationForm.get('dob')?.hasError('underage')">
+    You must be at least 18 years old to register
+  </mat-error>
+      </mat-form-field>
+
+      <!-- Submit -->
+      <button mat-raised-button color="primary" class="full-width" type="submit">
+        Register
+      </button>
+    </form>
+  </div>
+</div>

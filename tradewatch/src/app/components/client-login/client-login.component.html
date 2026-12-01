@@ -1,0 +1,48 @@
+<div class="login-container">
+  <div class="login-form">
+    <div class="form-container mat-elevation-z4">
+      <h2>{{ forgotMode ? 'Forgot Password' : 'Login' }}</h2>
+      <form [formGroup]="authForm" (ngSubmit)="onSubmit()">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Email</mat-label>
+          <input matInput type="email" formControlName="email">
+          <mat-error *ngIf="authForm.get('email')?.hasError('required')">Email is required</mat-error>
+          <mat-error *ngIf="authForm.get('email')?.hasError('email')">Invalid email</mat-error>
+        </mat-form-field>
+
+        <mat-form-field *ngIf="!forgotMode" appearance="outline" class="full-width">
+          <mat-label>Password</mat-label>
+          <input matInput
+                [type]="showPassword ? 'text' : 'password'"
+                formControlName="password">
+          <button mat-icon-button matSuffix type="button" (click)="togglePasswordVisibility()">
+            <mat-icon>{{ showPassword ? 'visibility_off' : 'visibility' }}</mat-icon>
+          </button>
+          <mat-error *ngIf="authForm.get('password')?.hasError('required')">Password is required</mat-error>
+          <mat-error *ngIf="authForm.get('password')?.hasError('minlength')">Min 6 characters</mat-error>
+      </mat-form-field>
+
+
+        <button mat-raised-button color="primary" class="full-width" type="submit">
+          {{ forgotMode ? 'Send Reset Link' : 'Login' }}
+        </button>
+      </form>
+
+      <div class="auth-links">
+        <button mat-button color="primary" (click)="goToRegistration()">
+          Create Account
+        </button>
+
+        <button mat-button color="accent" (click)="toggleForgotPassword()">
+          {{ forgotMode ? 'Back to Login' : 'Forgot Password?' }}
+        </button>
+
+        <div *ngIf="loginError" style="color: red; margin-top: 10px; font-weight: 600;">
+        {{ loginError }}
+      </div>
+      </div>
+    </div>
+  </div>
+  <div class="login-image">
+  </div>
+</div>

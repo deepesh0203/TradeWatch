@@ -1,0 +1,9 @@
+{
+  "users":[
+  { "email": "aarav.mehta@example.com", "password": "Aarav@123" },
+  { "email": "samantha.jones@example.com", "password": "SamJones@2023" },
+  { "email": "rahul.verma@example.com", "password": "RahulV@321" },
+  { "email": "michael.smith@example.com", "password": "MikeSmith#1" },
+  { "email": "neha.kapoor@example.com", "password": "NehaK!999" }
+]
+}

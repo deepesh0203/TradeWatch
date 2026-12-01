@@ -1,0 +1,70 @@
+.advisor-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000; /* ensure it floats above all other content */
+}
+
+.advisor-bubble {
+  background: #1976d2;
+  color: white;
+  border-radius: 50%;
+  padding: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001; /* ensure icon is above container if needed */
+}
+.advisor-window {
+  width: 320px;
+  max-height: 480px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.advisor-window.open {
+  display: flex;
+}
+
+.advisor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1976d2;
+  color: white;
+  padding: 10px;
+}
+
+.advisor-body {
+  padding: 10px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.message.bot {
+  background: #f1f1f1;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.side.buy {
+  color: green;
+  font-weight: bold;
+}
+.side.sell {
+  color: red;
+  font-weight: bold;
+}
+
+.advisor-footer {
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}

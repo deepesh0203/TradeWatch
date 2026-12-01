@@ -1,0 +1,1582 @@
+{
+  "orders": [
+    {
+      "id": "44bb",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "targetPrice": 100,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755149685203"
+    },
+    {
+      "id": "c4d7",
+      "instrumentId": "N123456",
+      "quantity": 123,
+      "targetPrice": 556,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755150063421"
+    },
+    {
+      "id": "82ba",
+      "instrumentId": "T67890",
+      "quantity": 123,
+      "targetPrice": 12344,
+      "direction": "S",
+      "clientId": "C12345",
+      "orderId": "ORD-1755150108441"
+    },
+    {
+      "id": "38d4",
+      "instrumentId": "T67890",
+      "quantity": 14,
+      "targetPrice": 78,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755151837128"
+    },
+    {
+      "id": "d34d",
+      "instrumentId": "N123456",
+      "quantity": 12,
+      "targetPrice": 10,
+      "direction": "S",
+      "clientId": "C12345",
+      "orderId": "ORD-1755151922223"
+    },
+    {
+      "id": "c32a",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "targetPrice": 56,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755153402538"
+    },
+    {
+      "id": "f7e6",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "targetPrice": 2,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755153875420"
+    },
+    {
+      "id": "66ca",
+      "instrumentId": "Q123",
+      "quantity": 134,
+      "targetPrice": 99,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755154242758"
+    },
+    {
+      "id": "8eb5",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "targetPrice": 1,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755154441906"
+    },
+    {
+      "id": "780b",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "targetPrice": 100,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755155489497"
+    },
+    {
+      "id": "89f2",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "targetPrice": 104,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755159178878"
+    },
+    {
+      "id": "1a70",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "targetPrice": 101,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755159209779"
+    },
+    {
+      "id": "c091",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "targetPrice": 102,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755187336050"
+    },
+    {
+      "id": "4030",
+      "instrumentId": "T67890",
+      "quantity": 10,
+      "targetPrice": 1.05,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755276634059"
+    },
+    {
+      "id": "0c2d",
+      "instrumentId": "T67890",
+      "quantity": 10,
+      "targetPrice": 1.02,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755276708647"
+    },
+    {
+      "id": "8270",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "targetPrice": 96,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755276817049"
+    },
+    {
+      "id": "2f8d",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "targetPrice": 95,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755276990749"
+    },
+    {
+      "id": "13a8",
+      "instrumentId": "C100",
+      "quantity": 100,
+      "targetPrice": 95,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755278043607"
+    },
+    {
+      "id": "9d01",
+      "instrumentId": "T67890",
+      "quantity": 100,
+      "targetPrice": 1.03,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755278578451"
+    },
+    {
+      "id": "5e7b",
+      "instrumentId": "T67890",
+      "quantity": 2,
+      "targetPrice": 1.03,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755279293270"
+    },
+    {
+      "id": "969d",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "targetPrice": 100,
+      "direction": "B",
+      "clientId": "C12345",
+      "orderId": "ORD-1755346865729"
+    },
+    {
+      "id": "be6c",
+      "instrumentId": "N123456",
+      "quantity": 5,
+      "targetPrice": 105,
+      "direction": "S",
+      "clientId": "C12345",
+      "orderId": "ORD-1755346923142"
+    },
+    {
+      "id": "7851",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "targetPrice": 104,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1755367604285"
+    },
+    {
+      "id": "9669",
+      "instrumentId": "N123789",
+      "quantity": 100,
+      "targetPrice": 312500,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1755371963908"
+    },
+    {
+      "id": "9ea9",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "targetPrice": 101,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755406688913"
+    },
+    {
+      "id": "433b",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "targetPrice": 105,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755418942903"
+    },
+    {
+      "id": "7d87",
+      "instrumentId": "Q456",
+      "quantity": 100,
+      "targetPrice": 323,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755418985147"
+    },
+    {
+      "id": "ec56",
+      "instrumentId": "T67894",
+      "quantity": 10,
+      "targetPrice": 1,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755419926851"
+    },
+    {
+      "id": "4df0",
+      "instrumentId": "N123456",
+      "quantity": 2,
+      "targetPrice": 104,
+      "direction": "S",
+      "clientId": "CL001",
+      "orderId": "ORD-1755425244725"
+    },
+    {
+      "id": "c6fa",
+      "instrumentId": "INS123",
+      "quantity": 5,
+      "targetPrice": 50,
+      "direction": "SELL",
+      "clientId": "C1",
+      "orderId": "O2"
+    },
+    {
+      "id": "3efc",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "targetPrice": 104,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755531601630"
+    },
+    {
+      "id": "c1dc",
+      "instrumentId": "N123456",
+      "quantity": 10000,
+      "targetPrice": 104,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755576436911"
+    },
+    {
+      "id": "f64b",
+      "instrumentId": "N123789",
+      "quantity": 8,
+      "targetPrice": 312500,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755576608062"
+    },
+    {
+      "id": "4a1b",
+      "instrumentId": "T67890",
+      "quantity": 110,
+      "targetPrice": 1.03,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755576667678"
+    },
+    {
+      "id": "ddff",
+      "instrumentId": "T67878",
+      "quantity": 110,
+      "targetPrice": 0.98,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1755576704974"
+    },
+    {
+      "id": "45c5",
+      "instrumentId": "T67890",
+      "quantity": 101,
+      "targetPrice": 1.03,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1755576956726"
+    },
+    {
+      "id": "0dbc",
+      "instrumentId": "C100",
+      "quantity": 12,
+      "targetPrice": 95,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1755576973914"
+    },
+    {
+      "id": "8a2a",
+      "instrumentId": "N123456",
+      "quantity": 1000000,
+      "targetPrice": 103,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1755577025571"
+    },
+    {
+      "id": "3cb9",
+      "instrumentId": "T67883",
+      "quantity": 101,
+      "targetPrice": 1.05,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1755577724976"
+    },
+    {
+      "id": "1a41",
+      "instrumentId": "T67894",
+      "quantity": 10,
+      "targetPrice": 1,
+      "direction": "S",
+      "clientId": "CL001",
+      "orderId": "ORD-1756197076213"
+    },
+    {
+      "id": "1e5a",
+      "instrumentId": "C100",
+      "quantity": 100,
+      "targetPrice": 96,
+      "direction": "B",
+      "clientId": "CL001",
+      "orderId": "ORD-1756198433460"
+    },
+    {
+      "id": "73a5",
+      "instrumentId": "T67890",
+      "quantity": 10,
+      "targetPrice": 1,
+      "direction": "S",
+      "clientId": "CL003",
+      "orderId": "ORD-1756198740384"
+    },
+    {
+      "id": "84f2",
+      "instrumentId": "T67894",
+      "quantity": 10000,
+      "targetPrice": 1,
+      "direction": "B",
+      "clientId": "CL003",
+      "orderId": "ORD-1756202866212"
+    }
+  ],
+  "users": [
+    {
+      "name": "Aarav Mehta",
+      "email": "aarav.mehta@example.com",
+      "password": "Aarav@123",
+      "id": "42e4",
+      "balance": 400
+    },
+    {
+      "name": "Samantha Jones",
+      "email": "samantha.jones@example.com",
+      "password": "SamJones@2023",
+      "id": "43e2",
+      "balance": 10000
+    },
+    {
+      "name": "Rahul Verma",
+      "email": "rahul.verma@example.com",
+      "password": "RahulV@321",
+      "id": "2eb6",
+      "balance": 10
+    },
+    {
+      "name": "Michael Smith",
+      "email": "michael.smith@example.com",
+      "password": "MikeSmith#1",
+      "id": "1efe",
+      "balance": 10000
+    },
+    {
+      "name": "Neha Kapoor",
+      "email": "neha.kapoor@example.com",
+      "password": "NehaK!999",
+      "id": "f714",
+      "balance": 10000
+    },
+    {
+      "name": "Test User",
+      "id": "e34d",
+      "email": "test@gmail.com",
+      "password": "dhruv1234?",
+      "balance": 10000
+    },
+    {
+      "name": "Test1 User",
+      "id": "98cc",
+      "email": "test1@gmail.com",
+      "password": "1234LetsGo$",
+      "balance": 10000
+    },
+    {
+      "id": "7d68",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "password": "1234LetsGo$",
+      "balance": 10000
+    },
+    {
+      "id": "f31a",
+      "name": "newuser",
+      "email": "newuser@yahoo.com",
+      "password": "qwerty123@",
+      "balance": 10000
+    },
+    {
+      "id": "e1d4",
+      "name": "Deepesh",
+      "email": "deepesh@yahoo.com",
+      "password": "qwerty123@",
+      "balance": 10000
+    },
+    {
+      "id": "b925",
+      "name": "Deepesh Sudhan",
+      "email": "deepesh@gmail.com",
+      "password": "qwerty123@",
+      "balance": 10000
+    },
+    {
+      "id": "d666",
+      "name": "Ramya",
+      "email": "ramya@gmail.com",
+      "password": "qwerty123@",
+      "balance": 10000
+    },
+    {
+      "id": "50b3",
+      "name": "shreyus",
+      "email": "shreyus@yahoo.com",
+      "password": "qwerty123@",
+      "balance": 10000
+    },
+    {
+      "id": "b7aa",
+      "name": "Shalini",
+      "email": "shalini.mail@example.com",
+      "password": "Shalu@123",
+      "balance": 10000
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "CL001",
+      "email": "aarav.mehta@example.com",
+      "dateOfBirth": "1990-05-12",
+      "country": "India",
+      "postalCode": "560001",
+      "identification": {
+        "type": "Aadhar",
+        "value": "1234-5678-9012"
+      },
+      "id": "bf0d"
+    },
+    {
+      "clientId": "CL002",
+      "email": "samantha.jones@example.com",
+      "dateOfBirth": "1985-11-23",
+      "country": "US",
+      "postalCode": "90210",
+      "identification": {
+        "type": "SSN",
+        "value": "123-45-6789"
+      },
+      "id": "feaf"
+    },
+    {
+      "clientId": "CL003",
+      "email": "rahul.verma@example.com",
+      "dateOfBirth": "1995-07-08",
+      "country": "India",
+      "postalCode": "110011",
+      "identification": {
+        "type": "Aadhar",
+        "value": "9876-5432-1098"
+      },
+      "id": "1ab1"
+    },
+    {
+      "clientId": "CL004",
+      "email": "michael.smith@example.com",
+      "dateOfBirth": "1978-02-14",
+      "country": "US",
+      "postalCode": "10001",
+      "identification": {
+        "type": "SSN",
+        "value": "987-65-4321"
+      },
+      "id": "6e21"
+    },
+    {
+      "clientId": "CL005",
+      "email": "neha.kapoor@example.com",
+      "dateOfBirth": "1992-09-30",
+      "country": "India",
+      "postalCode": "400001",
+      "identification": {
+        "type": "Aadhar",
+        "value": "4567-8901-2345"
+      },
+      "id": "1689"
+    },
+    {
+      "id": "d107",
+      "clientId": "CL1755331763",
+      "email": "test@gmail.com",
+      "dateOfBirth": "2006-10-10",
+      "country": "IN",
+      "postalCode": "123456",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123456789876"
+      }
+    },
+    {
+      "id": "fff4",
+      "clientId": "CL1755332614",
+      "email": "test1@gmail.com",
+      "dateOfBirth": "1993-03-01",
+      "country": "IN",
+      "postalCode": "123456",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123456789876"
+      }
+    },
+    {
+      "id": "7406",
+      "clientId": "CL1756189963",
+      "email": "abc@gmail.com",
+      "dateOfBirth": "1970-06-02",
+      "country": "IN",
+      "postalCode": "123456",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123456789123"
+      }
+    },
+    {
+      "id": "64e4",
+      "clientId": "CL1756734914",
+      "email": "newuser@yahoo.com",
+      "dateOfBirth": "1992-09-01",
+      "country": "IN",
+      "postalCode": "987654",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123456789101"
+      }
+    },
+    {
+      "id": "0953",
+      "clientId": "CL1756747389",
+      "email": "deepesh@yahoo.com",
+      "dateOfBirth": "1999-09-01",
+      "country": "IN",
+      "postalCode": "876535",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123490876534"
+      }
+    },
+    {
+      "id": "5e67",
+      "clientId": "CL1756747651",
+      "email": "deepesh@gmail.com",
+      "dateOfBirth": "1992-02-03",
+      "country": "IN",
+      "postalCode": "123456",
+      "identification": {
+        "type": "Aadhar",
+        "value": "908754321231"
+      }
+    },
+    {
+      "id": "7539",
+      "clientId": "CL1756747894",
+      "email": "ramya@gmail.com",
+      "dateOfBirth": "1993-10-11",
+      "country": "IN",
+      "postalCode": "1234567",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123456789101"
+      }
+    },
+    {
+      "id": "a62f",
+      "clientId": "CL1756748922",
+      "email": "shreyus@yahoo.com",
+      "dateOfBirth": "1993-02-08",
+      "country": "IN",
+      "postalCode": "123456",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123456789123"
+      }
+    },
+    {
+      "id": "f635",
+      "clientId": "CL1756796083",
+      "email": "shalini.mail@example.com",
+      "dateOfBirth": "1997-07-08",
+      "country": "IN",
+      "postalCode": "123456",
+      "identification": {
+        "type": "Aadhar",
+        "value": "123445678912"
+      }
+    }
+  ],
+  "price": [
+    {
+      "askPrice": 104.75,
+      "bidPrice": 104.25,
+      "priceTimestamp": "21-AUG-19 10.00.01.042000000 AM GMT",
+      "instrument": {
+        "instrumentId": "N123456",
+        "externalIdType": "CUSIP",
+        "externalId": "46625H100",
+        "categoryId": "STOCK",
+        "instrumentDescription": "JPMorgan Chase & Co. Capital Stock",
+        "maxQuantity": 1000,
+        "minQuantity": 1
+      },
+      "id": "82db"
+    },
+    {
+      "askPrice": 312500,
+      "bidPrice": 312000,
+      "priceTimestamp": "21-AUG-19 05.00.00.040000000 AM -05:00",
+      "instrument": {
+        "instrumentId": "N123789",
+        "externalIdType": "ISIN",
+        "externalId": "US0846707026",
+        "categoryId": "STOCK",
+        "instrumentDescription": "Berkshire Hathaway Inc. Class A",
+        "maxQuantity": 10,
+        "minQuantity": 1
+      },
+      "id": "9cc1"
+    },
+    {
+      "askPrice": 95.92,
+      "bidPrice": 95.42,
+      "priceTimestamp": "21-AUG-19 10.00.02.042000000 AM GMT",
+      "instrument": {
+        "instrumentId": "C100",
+        "externalIdType": "CUSIP",
+        "externalId": "48123Y5A0",
+        "categoryId": "CD",
+        "instrumentDescription": "JPMorgan Chase Bank, National Association 01/19",
+        "maxQuantity": 1000,
+        "minQuantity": 100
+      },
+      "id": "eaff"
+    },
+    {
+      "askPrice": 1.03375,
+      "bidPrice": 1.03390625,
+      "priceTimestamp": "21-AUG-19 10.00.02.000000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67890",
+        "externalIdType": "CUSIP",
+        "externalId": "9128285M8",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Note 3.125 15nov2028 10Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "a557"
+    },
+    {
+      "askPrice": 0.998125,
+      "bidPrice": 0.99828125,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67894",
+        "externalIdType": "CUSIP",
+        "externalId": "9128285Z9",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Note 2.5 31jan2024 5Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "2c86"
+    },
+    {
+      "askPrice": 1,
+      "bidPrice": 1.00015625,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67895",
+        "externalIdType": "CUSIP",
+        "externalId": "9128286A3",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Note 2.625 31jan2026 7Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "3442"
+    },
+    {
+      "askPrice": 0.999375,
+      "bidPrice": 0.999375,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67897",
+        "externalIdType": "CUSIP",
+        "externalId": "9128285X4",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Note 2.5 31jan2021 2Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "a710"
+    },
+    {
+      "askPrice": 0.999375,
+      "bidPrice": 0.999375,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67899",
+        "externalIdType": "CUSIP",
+        "externalId": "9128285V8",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Notes 2.5% 15jan2022 3Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "d74d"
+    },
+    {
+      "askPrice": 1.00375,
+      "bidPrice": 1.00375,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67880",
+        "externalIdType": "CUSIP",
+        "externalId": "9128285U0",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Note 1.5 31dec2023 5Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "81e0"
+    },
+    {
+      "askPrice": 1.0596875,
+      "bidPrice": 1.0596875,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67883",
+        "externalIdType": "CUSIP",
+        "externalId": "912810SE9",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Bond 3.375 15nov2048 30Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "b5fb"
+    },
+    {
+      "askPrice": 0.9853125,
+      "bidPrice": 0.98546875,
+      "priceTimestamp": "21-AUG-19 10.00.02.002000000 AM GMT",
+      "instrument": {
+        "instrumentId": "T67878",
+        "externalIdType": "CUSIP",
+        "externalId": "912810SD1",
+        "categoryId": "GOVT",
+        "instrumentDescription": "USA, Bond 3 15aug2048 30Y",
+        "maxQuantity": 10000,
+        "minQuantity": 100
+      },
+      "id": "0f9c"
+    },
+    {
+      "askPrice": 1162.42,
+      "bidPrice": 1161.42,
+      "priceTimestamp": "21-AUG-19 06.52.20.350000000 PM AMERICA/NEW_YORK",
+      "instrument": {
+        "instrumentId": "Q123",
+        "externalIdType": "CUSIP",
+        "externalId": "02079K107",
+        "categoryId": "STOCK",
+        "instrumentDescription": "Alphabet Inc. Class C Capital Stock",
+        "maxQuantity": 1000,
+        "minQuantity": 1
+      },
+      "id": "4e41"
+    },
+    {
+      "askPrice": 323.39,
+      "bidPrice": 322.89,
+      "priceTimestamp": "21-AUG-19 06.52.20.356000000 PM AMERICA/NEW_YORK",
+      "instrument": {
+        "instrumentId": "Q456",
+        "externalIdType": "CUSIP",
+        "externalId": "88160R101",
+        "categoryId": "STOCK",
+        "instrumentDescription": "Tesla, Inc. Common Stock",
+        "maxQuantity": 1000,
+        "minQuantity": 1
+      },
+      "id": "6dd7"
+    }
+  ],
+  "trades": [
+    {
+      "id": "c2d6",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "executionPrice": 56,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10,
+        "targetPrice": 56,
+        "direction": "B",
+        "clientId": "C56789",
+        "orderId": "ORD-1755153402538"
+      },
+      "clientId": "C56789",
+      "tradeId": "TRD-1755153402540",
+      "cashValue": 56
+    },
+    {
+      "id": "fd2a",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "executionPrice": 2,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 1,
+        "targetPrice": 2,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755153875420"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755153875424",
+      "cashValue": 2
+    },
+    {
+      "id": "3595",
+      "instrumentId": "Q123",
+      "quantity": 134,
+      "executionPrice": 99,
+      "direction": "B",
+      "order": {
+        "instrumentId": "Q123",
+        "quantity": 134,
+        "targetPrice": 99,
+        "direction": "B",
+        "clientId": "C56789",
+        "orderId": "ORD-1755154242758"
+      },
+      "clientId": "C56789",
+      "tradeId": "TRD-1755154242762",
+      "cashValue": 99
+    },
+    {
+      "id": "b114",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "executionPrice": 1,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 10,
+        "targetPrice": 1,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755154441906"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755154441910",
+      "cashValue": 10
+    },
+    {
+      "id": "ec93",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "executionPrice": 100,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 10,
+        "targetPrice": 100,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755155489497"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755155489501",
+      "cashValue": 1000
+    },
+    {
+      "id": "d97d",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "executionPrice": 104,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 1,
+        "targetPrice": 104,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755159178878"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755159178880",
+      "cashValue": 104
+    },
+    {
+      "id": "bbef",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "executionPrice": 101,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 1,
+        "targetPrice": 101,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755159209779"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755159209780",
+      "cashValue": 101
+    },
+    {
+      "id": "642f",
+      "instrumentId": "N123456",
+      "quantity": 1,
+      "executionPrice": 102,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 1,
+        "targetPrice": 102,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755187336050"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755187336051",
+      "cashValue": 102
+    },
+    {
+      "id": "6062",
+      "instrumentId": "T67890",
+      "quantity": 10,
+      "executionPrice": 1.05,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 10,
+        "targetPrice": 1.05,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755276634059"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755276634060",
+      "cashValue": 10.5
+    },
+    {
+      "id": "29a6",
+      "instrumentId": "T67890",
+      "quantity": 10,
+      "executionPrice": 1.02,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 10,
+        "targetPrice": 1.02,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755276708647"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755276708648",
+      "cashValue": 10.2
+    },
+    {
+      "id": "2da9",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "executionPrice": 96,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 10,
+        "targetPrice": 96,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755276817049"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755276817050",
+      "cashValue": 960
+    },
+    {
+      "id": "7eaa",
+      "instrumentId": "C100",
+      "quantity": 10,
+      "executionPrice": 95,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 10,
+        "targetPrice": 95,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755276990749"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755276990750",
+      "cashValue": 950
+    },
+    {
+      "id": "eb95",
+      "instrumentId": "C100",
+      "quantity": 100,
+      "executionPrice": 95,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 100,
+        "targetPrice": 95,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755278043607"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755278043610",
+      "cashValue": 9500
+    },
+    {
+      "id": "9e38",
+      "instrumentId": "T67890",
+      "quantity": 100,
+      "executionPrice": 1.03,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 100,
+        "targetPrice": 1.03,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755278578451"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755278578455",
+      "cashValue": 103
+    },
+    {
+      "id": "254a",
+      "instrumentId": "T67890",
+      "quantity": 2,
+      "executionPrice": 1.03,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 2,
+        "targetPrice": 1.03,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755279293270"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755279293272",
+      "cashValue": 2.06
+    },
+    {
+      "id": "ee35",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "executionPrice": 100,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10,
+        "targetPrice": 100,
+        "direction": "B",
+        "clientId": "C12345",
+        "orderId": "ORD-1755346865729"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755346865760",
+      "cashValue": 1000
+    },
+    {
+      "id": "d836",
+      "instrumentId": "N123456",
+      "quantity": 5,
+      "executionPrice": 105,
+      "direction": "S",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 5,
+        "targetPrice": 105,
+        "direction": "S",
+        "clientId": "C12345",
+        "orderId": "ORD-1755346923142"
+      },
+      "clientId": "C12345",
+      "tradeId": "TRD-1755346923165",
+      "cashValue": 525
+    },
+    {
+      "id": "e2fa",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "executionPrice": 104,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10,
+        "targetPrice": 104,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1755367604285"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1755367604315",
+      "cashValue": 1040
+    },
+    {
+      "id": "5c14",
+      "instrumentId": "N123789",
+      "quantity": 100,
+      "executionPrice": 312500,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123789",
+        "quantity": 100,
+        "targetPrice": 312500,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1755371963908"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1755371963940",
+      "cashValue": 31250000
+    },
+    {
+      "id": "9804",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "executionPrice": 101,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10,
+        "targetPrice": 101,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755406688913"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755406688944",
+      "cashValue": 1010
+    },
+    {
+      "id": "2a68",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "executionPrice": 105,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10,
+        "targetPrice": 105,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755418942903"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755418942916",
+      "cashValue": 1050
+    },
+    {
+      "id": "33c7",
+      "instrumentId": "Q456",
+      "quantity": 100,
+      "executionPrice": 323,
+      "direction": "B",
+      "order": {
+        "instrumentId": "Q456",
+        "quantity": 100,
+        "targetPrice": 323,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755418985147"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755418985163",
+      "cashValue": 32300
+    },
+    {
+      "id": "0345",
+      "instrumentId": "T67894",
+      "quantity": 10,
+      "executionPrice": 1,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67894",
+        "quantity": 10,
+        "targetPrice": 1,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755419926851"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755419926883",
+      "cashValue": 10
+    },
+    {
+      "id": "52f9",
+      "instrumentId": "N123456",
+      "quantity": 2,
+      "executionPrice": 104,
+      "direction": "S",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 2,
+        "targetPrice": 104,
+        "direction": "S",
+        "clientId": "CL001",
+        "orderId": "ORD-1755425244725"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755425244758",
+      "cashValue": 208
+    },
+    {
+      "id": "d67d",
+      "instrumentId": "N123456",
+      "quantity": 10,
+      "executionPrice": 104,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10,
+        "targetPrice": 104,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755531601630"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755531601664",
+      "cashValue": 1040
+    },
+    {
+      "id": "444d",
+      "instrumentId": "N123456",
+      "quantity": 10000,
+      "executionPrice": 104,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 10000,
+        "targetPrice": 104,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755576436911"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755576436922",
+      "cashValue": 1040000
+    },
+    {
+      "id": "6dfb",
+      "instrumentId": "N123789",
+      "quantity": 8,
+      "executionPrice": 312500,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123789",
+        "quantity": 8,
+        "targetPrice": 312500,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755576608062"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755576608072",
+      "cashValue": 2500000
+    },
+    {
+      "id": "e49f",
+      "instrumentId": "T67890",
+      "quantity": 110,
+      "executionPrice": 1.03,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 110,
+        "targetPrice": 1.03,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755576667678"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755576667696",
+      "cashValue": 113.3
+    },
+    {
+      "id": "be61",
+      "instrumentId": "T67878",
+      "quantity": 110,
+      "executionPrice": 0.98,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67878",
+        "quantity": 110,
+        "targetPrice": 0.98,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1755576704974"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1755576705008",
+      "cashValue": 107.8
+    },
+    {
+      "id": "935d",
+      "instrumentId": "T67890",
+      "quantity": 101,
+      "executionPrice": 1.03,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 101,
+        "targetPrice": 1.03,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1755576956726"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1755576956758",
+      "cashValue": 104.03
+    },
+    {
+      "id": "d21c",
+      "instrumentId": "C100",
+      "quantity": 12,
+      "executionPrice": 95,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 12,
+        "targetPrice": 95,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1755576973914"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1755576973945",
+      "cashValue": 1140
+    },
+    {
+      "id": "7225",
+      "instrumentId": "N123456",
+      "quantity": 1000000,
+      "executionPrice": 103,
+      "direction": "B",
+      "order": {
+        "instrumentId": "N123456",
+        "quantity": 1000000,
+        "targetPrice": 103,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1755577025571"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1755577025600",
+      "cashValue": 103000000
+    },
+    {
+      "id": "ccfa",
+      "instrumentId": "T67883",
+      "quantity": 101,
+      "executionPrice": 1.05,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67883",
+        "quantity": 101,
+        "targetPrice": 1.05,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1755577724976"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1755577725008",
+      "cashValue": 106.05000000000001
+    },
+    {
+      "id": "deeb",
+      "instrumentId": "T67894",
+      "quantity": 10,
+      "executionPrice": 1,
+      "direction": "S",
+      "order": {
+        "instrumentId": "T67894",
+        "quantity": 10,
+        "targetPrice": 1,
+        "direction": "S",
+        "clientId": "CL001",
+        "orderId": "ORD-1756197076213"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1756197076243",
+      "cashValue": 10
+    },
+    {
+      "id": "c528",
+      "instrumentId": "C100",
+      "quantity": 100,
+      "executionPrice": 96,
+      "direction": "B",
+      "order": {
+        "instrumentId": "C100",
+        "quantity": 100,
+        "targetPrice": 96,
+        "direction": "B",
+        "clientId": "CL001",
+        "orderId": "ORD-1756198433460"
+      },
+      "clientId": "CL001",
+      "tradeId": "TRD-1756198433494",
+      "cashValue": 9600
+    },
+    {
+      "id": "99ae",
+      "instrumentId": "T67890",
+      "quantity": 10,
+      "executionPrice": 1,
+      "direction": "S",
+      "order": {
+        "instrumentId": "T67890",
+        "quantity": 10,
+        "targetPrice": 1,
+        "direction": "S",
+        "clientId": "CL003",
+        "orderId": "ORD-1756198740384"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1756198740398",
+      "cashValue": 10
+    },
+    {
+      "id": "baba",
+      "instrumentId": "T67894",
+      "quantity": 10000,
+      "executionPrice": 1,
+      "direction": "B",
+      "order": {
+        "instrumentId": "T67894",
+        "quantity": 10000,
+        "targetPrice": 1,
+        "direction": "B",
+        "clientId": "CL003",
+        "orderId": "ORD-1756202866212"
+      },
+      "clientId": "CL003",
+      "tradeId": "TRD-1756202866243",
+      "cashValue": 10000
+    }
+  ],
+  "preferences": [
+    {
+      "investmentPurpose": "zxcvbnm ",
+      "riskTolerance": "AVERAGE",
+      "incomeCategory": "20,001 - 40,000",
+      "lengthOfInvestment": "5-7 years",
+      "acceptedTerms": true,
+      "clientId": 6464,
+      "id": "d68e"
+    },
+    {
+      "investmentPurpose": "Retirement",
+      "riskTolerance": "AVERAGE",
+      "incomeCategory": "40,001 - 60,000",
+      "lengthOfInvestment": "0-5 years",
+      "acceptedTerms": true,
+      "clientId": "CL001",
+      "id": "458b"
+    },
+    {
+      "id": "090e",
+      "investmentPurpose": "exp",
+      "riskTolerance": "AGGRESSIVE",
+      "incomeCategory": "20,001 - 40,000",
+      "lengthOfInvestment": "5-7 years",
+      "acceptedTerms": true,
+      "clientId": "CL1755331763"
+    },
+    {
+      "investmentPurpose": "personal",
+      "riskTolerance": "AVERAGE",
+      "incomeCategory": "20,001 - 40,000",
+      "lengthOfInvestment": "7-10 years",
+      "acceptedTerms": true,
+      "clientId": "CL003",
+      "id": "713a"
+    },
+    {
+      "id": "a3c6",
+      "investmentPurpose": "Retirement",
+      "riskTolerance": "AVERAGE",
+      "incomeCategory": "80,001 - 100,000",
+      "lengthOfInvestment": "10-15 years",
+      "acceptedTerms": true,
+      "clientId": "CL1756734914"
+    },
+    {
+      "id": "d0f3",
+      "clientId": "CL1756747389",
+      "investmentPurpose": "Retirement",
+      "riskTolerance": "AGGRESSIVE",
+      "incomeCategory": "80,001 - 100,000",
+      "investmentLength": "5-7 years",
+      "acceptedTerms": "Y"
+    }
+  ]
+}

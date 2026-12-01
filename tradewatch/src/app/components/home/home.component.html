@@ -1,0 +1,64 @@
+<!-- home.component.html -->
+<mat-toolbar
+  class="dark-navy-toolbar"
+>
+<div class="header">
+  <h1 class="toolbar-title"><img src="assets/media/logo.png" alt="TradeWatch Logo" class="logo"> TradeWatch</h1>
+  <div class="flex items-center gap-2">
+    <button mat-icon-button aria-label="User Profile" class="hover:bg-white/20 transition-colors" (click)="openProfileDialog()">
+      <mat-icon>account_circle</mat-icon>
+    </button>
+    <button mat-icon-button aria-label="Logout" class="hover:bg-white/20 transition-colors" (click)="logout()">
+      <mat-icon>logout</mat-icon>
+    </button>
+  </div>
+  </div>
+</mat-toolbar>
+
+<div class="tab-wrapper flex-grow">
+  <mat-tab-group animationDuration="500ms" class="h-full">
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="mr-2">home</mat-icon>
+        Home
+      </ng-template>
+      <app-landing-page></app-landing-page>
+    </mat-tab>
+    <mat-tab >
+      <ng-template mat-tab-label>
+        <mat-icon class="mr-2">work</mat-icon>
+        Portfolio
+      </ng-template>
+      <app-portfolio></app-portfolio>
+    </mat-tab>
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="mr-2">history</mat-icon>
+        Trade History
+      </ng-template>
+      <app-history></app-history>
+    </mat-tab>
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="mr-2">swap_horiz</mat-icon>
+        Trade
+      </ng-template>
+      <app-buy></app-buy>
+    </mat-tab>
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="mr-2">tune</mat-icon>
+        Investment Preferences
+      </ng-template>
+      <app-preference></app-preference>
+    </mat-tab>
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="mr-2">bar_chart</mat-icon>
+        Activity Reports
+      </ng-template>
+      <app-report></app-report>
+    </mat-tab>
+  </mat-tab-group>
+</div>
+<app-chatbot></app-chatbot>

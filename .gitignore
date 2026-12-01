@@ -1,0 +1,37 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+/trade-middleware/node_modules/
+/trade-middleware/.env
+# General node and Python ignores
+node_modules/
+.env
+__pycache__/
+*.pyc
+# Java build output
+target/
+*.class
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+# Coverage and test output
+coverage/
+*.log
+*.dumpstream
+# Maven and Gradle
+.mvn/
+.settings/
+build/
+# Angular
+dist/
+# Misc
+*.swp
+*.swo
+FMTS/
+

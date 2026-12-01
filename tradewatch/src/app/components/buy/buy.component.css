@@ -1,0 +1,124 @@
+/* Add space between navbar and search bar */
+.search-bar {
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+.table-container {
+  max-height: 400px;
+  margin-top: 20px;
+  padding: 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+mat-header-cell, mat-cell {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+mat-header-cell {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  position: sticky;
+  top: 0;                  /* Keeps header at the top */
+  z-index: 1;              /* Keeps header above rows */
+}
+
+mat-row:hover {
+  background-color: #f9f9f9;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.subHeading {
+  margin-top: 5vh;
+}
+
+/* Title Styling */
+.dialog-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Dialog content spacing */
+.dialog-content {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+/* Form layout */
+.trade-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* space between fields */
+}
+
+/* Form fields */
+.trade-form-field {
+  width: 100%;
+}
+
+.trade-form-field mat-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Actions area */
+.dialog-actions {
+  margin-top: 16px;
+}
+
+/* Make buttons slightly bigger */
+.mat-raised-button {
+  font-size: 0.95rem;
+  padding: 6px 16px;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.95rem;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.success-snackbar {
+  background-color: #4caf50; /* Green */
+  color: white;
+  font-weight: bold;
+  font-size:larger; /* Bigger font */
+  padding: 16px 24px; /* More padding for height/width */
+  border-radius: 6px; /* Rounded edges */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); /* Slight shadow */
+}
+
+.trade-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  background-color: #f1f1f1;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.trade-info div {
+  display: flex;
+  gap: 4px;
+}
+
+
+
+
+
+

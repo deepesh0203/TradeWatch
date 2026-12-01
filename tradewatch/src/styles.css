@@ -1,0 +1,211 @@
+/* AG Grid Holdings Table Color Overrides (global) */
+::ng-deep .ag-theme-alpine-dark .ag-header {
+  background: linear-gradient(90deg, #0a174e 60%, #1565c0 100%) !important;
+  color: #fff !important;
+  font-size: 1.15rem !important;
+  font-weight: bold !important;
+  border-bottom: none !important;
+  text-align: center !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-header-cell {
+  color: #fff !important;
+  font-weight: bold !important;
+  font-size: 1.08rem !important;
+  border-right: 2px solid #e0e0e0 !important;
+  background: transparent !important;
+  text-align: center !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-header-cell-label {
+  justify-content: center !important;
+  text-align: center !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-row {
+  font-size: 1.08rem !important;
+  background: #f7fafd !important;
+  transition: background 0.3s !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-row:nth-child(even) {
+  background: #e3f2fd !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-row:hover {
+  background: #e0f7fa !important;
+  color: #0a174e !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-cell {
+  text-align: center !important;
+  border-bottom: 2px solid #0a174e !important;
+  font-size: 1.05rem !important;
+}
+::ng-deep .ag-theme-alpine-dark .ag-cell:not(:last-child),
+::ng-deep .ag-theme-alpine-dark .ag-header-cell:not(:last-child) {
+  border-right: 2px solid #e0e0e0 !important;
+}
+/* You can add global styles to this file, and also import other style files */
+
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background: #f7faff; /* Minimal light background */
+}
+
+/* Portfolio container */
+.portfolio-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  max-width: 1100px;
+  margin: 32px auto;
+  color: #222;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+/* Summary section */
+.summary-section {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  padding: 18px 0;
+  background: none;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+  border-radius: 14px;
+  margin-bottom: 32px;
+  overflow-x: auto;
+}
+
+/* Vibrant, modern stat box styling for portfolio stats */
+.stat-box {
+  background: linear-gradient(120deg, #1565c0 60%, #4fc3f7 100%);
+  border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(21,101,192,0.13);
+  padding: 20px 28px;
+  min-width: 180px;
+  flex: 1 1 220px;
+  text-align: center;
+  margin: 0;
+  transition: box-shadow 0.2s;
+  border: 2px solid #e3eafc;
+  color: #fff;
+}
+
+.stat-box .label {
+  font-size: 1.08rem;
+  color: #e3eafc;
+  margin-bottom: 8px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(21,101,192,0.13);
+}
+
+.stat-box .value {
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(21,101,192,0.13);
+  letter-spacing: 0.5px;
+}
+
+
+/* Responsive, vibrant Instrument Allocation (chart) section */
+.chart-section {
+  background: linear-gradient(120deg, #fff 60%, #e3eafc 100%);
+  border-radius: 14px;
+  padding: 28px 24px 24px 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 16px rgba(21,101,192,0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chart-section h2 {
+  margin-bottom: 18px;
+  font-size: 1.25rem;
+  color: #1565c0;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.chart-section canvas {
+  width: 340px !important;
+  height: 340px !important;
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 8px rgba(21,101,192,0.08);
+}
+
+
+/* Responsive, modern Holdings table section */
+.table-section {
+  background: linear-gradient(120deg, #fff 60%, #e3eafc 100%);
+  border-radius: 14px;
+  padding: 20px 10px 10px 10px;
+  box-shadow: 0 2px 16px rgba(21,101,192,0.10);
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 32px auto;
+  overflow-x: auto;
+}
+
+
+
+/* Headings */
+
+/* Center the Holdings heading */
+h2 {
+  margin: 28px 0 14px 0;
+  font-size: 1.2rem;
+  color: #1565c0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .summary-section {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 12px;
+  }
+  .portfolio-container {
+    padding: 14px 4px;
+  }
+  .stat-box {
+    min-width: 120px;
+    padding: 12px 6px;
+    font-size: 0.92rem;
+  }
+  .chart-section {
+    padding: 14px 2px 10px 2px;
+    max-width: 98vw;
+  }
+  .chart-section canvas {
+    width: 180px !important;
+    height: 180px !important;
+  }
+  .table-section {
+    padding: 8px 0 0 0;
+    max-width: 99vw;
+  }
+}
+
+.status-success {
+  color: #1a7f37 !important; /* green */
+  font-weight: bold;
+}
+
+.status-failed {
+  color: #d32f2f !important; /* red */
+  font-weight: bold;
+}

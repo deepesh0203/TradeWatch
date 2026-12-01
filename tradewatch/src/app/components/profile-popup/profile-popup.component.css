@@ -1,0 +1,46 @@
+.mat-mdc-dialog-container .mat-mdc-dialog-title {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+.mat-mdc-dialog-content {
+  padding: 0 24px;
+  overflow: hidden;
+}
+
+.mat-mdc-dialog-content p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.mat-mdc-dialog-content strong {
+  color: #333;
+}
+
+.mat-mdc-dialog-actions {
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  margin-top: 20px;
+}
+
+.wallet-balance-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.recharge-input {
+  margin-top: 20px;
+}
+
+.success-message {
+  color: green;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+}

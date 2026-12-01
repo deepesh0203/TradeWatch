@@ -1,0 +1,122 @@
+<ng-template #tradeDialog let-data>
+<h2 mat-dialog-title class="dialog-title">
+    Trade: {{ data.instrumentDescription }}
+</h2>
+ 
+  <mat-dialog-content class="dialog-content">
+<!-- Trade Info: Type, Price, Holdings -->
+<div class="trade-info">
+<div>
+<strong>Trade Type:</strong> {{ tradeOption === 'B' ? 'Buy' : 'Sell' }}
+</div>
+<div>
+<strong>Price:</strong>
+        {{ tradeOption === 'B' ? data.askPrice : data.bidPrice | number:'1.2-2' }}
+</div>
+<div *ngIf="tradeOption === 'S'">
+<strong>Holdings:</strong> {{ holdings[data.instrumentId] || 0 }} units
+</div>
+</div>
+ 
+    <form #tradeForm="ngForm" class="trade-form">
+<mat-form-field appearance="fill" class="trade-form-field">
+<mat-label>Quantity</mat-label>
+<input matInput type="number" name="quantity" [(ngModel)]="tradeFormData.quantity" required>
+</mat-form-field>
+ 
+      <div *ngIf="quantityCheckError" class="error-message">
+        ⚠️ Quantity must be between {{ data.minQuantity }} and {{ data.maxQuantity }}.
+</div>
+ 
+      <mat-form-field appearance="fill" class="trade-form-field">
+<mat-label>Target Price</mat-label>
+<input matInput type="number" name="targetPrice" [(ngModel)]="tradeFormData.targetPrice" required>
+</mat-form-field>
+</form>
+ 
+    <div *ngIf="priceDifferenceOK === false" class="error-message">
+      ⚠️ The price difference is more than 5%. The trade failed.
+</div>
+<div *ngIf="balaceCheckError === true" class="error-message">
+      ⚠️ Insufficient balance to complete this purchase.
+</div>
+<div *ngIf="sellQuantityError" class="error-message">
+      ⚠️ You cannot sell more than your available quantity ({{ holdings[data.instrumentId] || 0 }}).
+</div>
+</mat-dialog-content>
+ 
+  <mat-dialog-actions align="end" class="dialog-actions">
+<button mat-button mat-dialog-close>Cancel</button>
+<button mat-raised-button color="primary" (click)="confirmtrade(data)"
+      [disabled]="!tradeFormData.quantity || !tradeFormData.targetPrice">
+      Confirm
+</button>
+</mat-dialog-actions>
+</ng-template>
+ 
+<!-- Category Filter -->
+<mat-form-field appearance="fill">
+<mat-label>Select Category</mat-label>
+<mat-select [(value)]="selectedCategory" (selectionChange)="filterData()">
+<mat-option *ngFor="let category of uniqueCategories" [value]="category">
+      {{ category }}
+</mat-option>
+</mat-select>
+</mat-form-field>
+ 
+<!-- Table -->
+<div class="table-container">
+<mat-table *ngIf="dataSource.data.length" [dataSource]="dataSource" class="mat-elevation-z8 custom-table">
+ 
+    <ng-container matColumnDef="instrumentId">
+<mat-header-cell *matHeaderCellDef> ID </mat-header-cell>
+<mat-cell *matCellDef="let element"> {{ element.instrumentId }} </mat-cell>
+</ng-container>
+ 
+    <ng-container matColumnDef="instrumentDescription">
+<mat-header-cell *matHeaderCellDef> Description </mat-header-cell>
+<mat-cell *matCellDef="let element"> {{ element.instrumentDescription }} </mat-cell>
+</ng-container>
+ 
+    <ng-container matColumnDef="maxQuantity">
+<mat-header-cell *matHeaderCellDef> Max Quantity </mat-header-cell>
+<mat-cell *matCellDef="let element"> {{ element.maxQuantity }} </mat-cell>
+</ng-container>
+ 
+    <ng-container matColumnDef="minQuantity">
+<mat-header-cell *matHeaderCellDef> Min Quantity </mat-header-cell>
+<mat-cell *matCellDef="let element"> {{ element.minQuantity }} </mat-cell>
+</ng-container>
+ 
+    <!-- Actions Column -->
+<ng-container matColumnDef="actions">
+<mat-header-cell *matHeaderCellDef> Actions </mat-header-cell>
+<mat-cell *matCellDef="let element" class="action-buttons">
+<!-- Buy Button -->
+<button mat-raised-button color="primary"
+                (click)="opentradeDialog(element,'B')">
+          Buy
+</button>
+ 
+        <!-- Sell Button -->
+<button mat-raised-button color="warn"
+                (click)="opentradeDialog(element,'S')"
+                [disabled]="!holdingsLoaded || !holdings[element.instrumentId] || holdings[element.instrumentId] <= 0">
+          Sell
+</button>
+ 
+        <!-- Watchlist Icon -->
+<button mat-icon-button color="accent"
+  (click)="addToWatchlist(element)"
+  matTooltip="Add to Watchlist">
+  <mat-icon>star</mat-icon>
+</button>
+</mat-cell>
+</ng-container>
+ 
+    <!-- Header & Row -->
+<mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+<mat-row *matRowDef="let row; columns: displayedColumns;"></mat-row>
+ 
+  </mat-table>
+</div>

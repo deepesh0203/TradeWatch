@@ -1,0 +1,35 @@
+<h2 mat-dialog-title>User Profile</h2>
+
+<mat-dialog-content>
+  <div *ngIf="userData">
+    <p><strong>Name:</strong> {{ userData.name }}</p>
+    <p><strong>Email:</strong> {{ userData.email }}</p>
+    <p><strong>Wallet Balance:</strong> {{ userData.balance}}</p>
+
+    <div class="wallet-balance-actions">
+      <button mat-raised-button color="primary" (click)="toggleRecharge()">
+        {{ showRecharge ? 'Cancel' : 'Recharge Now' }}
+      </button>
+    </div>
+
+    <div *ngIf="showRecharge" class="recharge-input">
+      <mat-form-field appearance="outline" style="width:100%">
+        <mat-label>Enter Amount</mat-label>
+        <input matInput type="number" [(ngModel)]="cashAmount" min="1" max="10000">
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" (click)="addBalance()">Add</button>
+    </div>
+
+    <p *ngIf="successMessage" class="success-message">{{ successMessage }}</p>
+    <p *ngIf="errorMessage" class="error-message">{{ errorMessage }}</p>
+  </div>
+
+  <div *ngIf="!userData">
+    <p>No user data available.</p>
+  </div>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button (click)="onClose()">Close</button>
+</mat-dialog-actions>

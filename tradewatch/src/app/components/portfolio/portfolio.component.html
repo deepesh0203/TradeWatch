@@ -1,0 +1,46 @@
+<div class="portfolio-container">
+  <div class="summary-section">
+    <div class="stat-box">
+      <div class="label">Net Worth</div>
+      <div class="value">${{ netWorth | number:'1.2-2' }}</div>
+    </div>
+
+  <div class="stat-box">
+    <div class="label">Overall Gains</div>
+    <div class="value">{{ overallGains >= 0 ? '+' : '' }}${{ overallGains | number:'1.2-2' }}</div>
+  </div>
+
+  <div class="stat-box">
+    <div class="label">Overall Returns</div>
+    <div class="value">{{ overallReturns | number:'1.2-2' }}%</div>
+  </div>
+
+  <div class="stat-box">
+    <div class="label">Remaining Balance</div>
+    <div class="value">${{ remainingBalance | number:'1.2-2' }}</div>
+  </div>
+
+  </div>
+
+    <div class="chart-section" *ngIf="isBrowser" >
+      <h2>Instrument Allocation</h2>
+      <canvas baseChart
+        [data]="pieChartData"
+        [options]="pieChartOptions"
+        type="doughnut"
+        style="width: 500px; height: 500px;">
+      </canvas>
+    </div>
+    <h2>Holdings</h2>
+    <div class="table-section " *ngIf="isBrowser">
+      <ag-grid-angular
+      class="ag-theme-alpine-dark"
+      [rowData]="Holdings_rowData"
+      [columnDefs]="Holdings_ColumnDefs"
+      [defaultColDef]="defaultColDef"
+      [paginationPageSize]="5"
+      [pagination]="true"
+      [domLayout]="'autoHeight'">
+      </ag-grid-angular>
+    </div>
+</div>

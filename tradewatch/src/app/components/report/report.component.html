@@ -1,0 +1,115 @@
+<div class="page-container">
+  <h1 class="title">Client Activity Reports</h1>
+
+  <mat-card class="mb-4">
+    <mat-card-content>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Choose Report Type</mat-label>
+        <mat-select [(value)]="selectedReport">
+          <mat-option value="trade-summary">Trade Summary</mat-option>
+          <mat-option value="holdings-report">Holdings Report</mat-option>
+          <mat-option value="client-activity">Client Activity</mat-option>
+        </mat-select>
+      </mat-form-field>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card>
+    <mat-card-content>
+      <h2 class="subtitle">{{ selectedReport.replace('-', ' ') | titlecase }}</h2>
+      <p class="description">{{ reportDescription }}</p>
+
+      <!-- Export buttons -->
+      <button
+        *ngIf="selectedReport === 'trade-summary' && tradeHistory.length > 0"
+        mat-raised-button color="accent"
+        (click)="exportReport('tradeHistoryTable', 'Trade History Report')">
+        Print/Export PDF
+      </button>
+
+      <button
+        *ngIf="selectedReport === 'holdings-report' && holdings.length > 0"
+        mat-raised-button color="accent"
+        (click)="exportReport('holdingsTable', 'Holdings Report')">
+        Print/Export PDF
+      </button>
+
+      <button
+        *ngIf="selectedReport === 'client-activity' && clientActivities.length > 0"
+        mat-raised-button color="accent"
+        (click)="exportReport('clientActivityTable', 'Client Activity Log')">
+        Print/Export PDF
+      </button>
+    </mat-card-content>
+  </mat-card>
+
+  <!-- Trade History Table -->
+  <div *ngIf="selectedReport === 'trade-summary' && tradeHistory.length > 0" class="printable-table" id="tradeHistoryTable">
+    <h3>Trade History</h3>
+    <table border="1" cellpadding="6" cellspacing="0" style="width:100%; border-collapse:collapse;">
+      <thead>
+        <tr>
+          <th>Client Id</th>
+          <th>Order Id</th>
+          <th>Instrument</th>
+          <th>Quantity</th>
+          <th>Direction</th>
+          <th>Target Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let trade of tradeHistory">
+          <td>{{ trade.clientId }}</td>
+          <td>{{ trade.orderId }}</td>
+          <td>{{ trade.instrumentId }}</td>
+          <td>{{ trade.quantity }}</td>
+          <td>{{ trade.direction }}</td>
+          <td>{{ trade.targetPrice }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+ <!-- Holdings Table -->
+<div *ngIf="selectedReport === 'holdings-report' && holdings.length > 0" class="holdings-table" id="holdingsTable">
+  <h3>Portfolio Holdings</h3>
+  <table border="1" cellpadding="6" cellspacing="0" style="width:100%; border-collapse:collapse;">
+    <thead>
+      <tr>
+        <th>Instrument</th>
+        <th>Overall Quantity</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let row of holdings">
+        <td>{{ row.instrumentId }}</td>
+        <td>{{ row.overallQuantity }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <!-- Client Activity Table -->
+  <div *ngIf="selectedReport === 'client-activity' && clientActivities.length > 0" class="holdings-table" id="clientActivityTable">
+    <h3>Client Activity Log</h3>
+    <table border="1" cellpadding="6" cellspacing="0" style="width:100%; border-collapse:collapse;">
+      <thead>
+        <tr>
+          <th>Client Id</th>
+          <th>Activity</th>
+          <th>Description</th>
+          <th>Timestamp</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let activity of clientActivities">
+          <td>{{ activity.clientId }}</td>
+          <td>{{ activity.activity }}</td>
+          <td>{{ activity.description }}</td>
+          <td>{{ activity.activityDate | date:'short' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
