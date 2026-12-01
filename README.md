@@ -1,140 +1,75 @@
-<p align="center">
-  <img width="250" src="/yargs-logo.png">
-</p>
-<h1 align="center"> Yargs </h1>
-<p align="center">
-  <b >Yargs be a node.js library fer hearties tryin' ter parse optstrings</b>
-</p>
+TradeWatch 📈
+A Full-Stack Trading Platform
 
-<br>
+TradeWatch is a full-stack trading application built to make portfolio management and stock trading easier. It brings together trading, portfolio tracking, transaction history, and a Robo-Advisor that suggests investments based on users' risk preferences and portfolio performance.
 
-[![Build Status][travis-image]][travis-url]
-[![NPM version][npm-image]][npm-url]
-[![js-standard-style][standard-image]][standard-url]
-[![Coverage][coverage-image]][coverage-url]
-[![Conventional Commits][conventional-commits-image]][conventional-commits-url]
-[![Slack][slack-image]][slack-url]
+Features
+User Authentication: Secure login and user management.
+Portfolio Dashboard: Track holdings, balances, and portfolio performance.
+Buy/Sell Trading: Place trades and manage transactions.
+Trade History: Keep track of previous orders and transactions.
+Robo-Advisor: Get investment suggestions based on risk appetite and portfolio performance.
+Activity Tracking: Record user actions such as logins, trades, and preference updates.
+Tech Stack
+Frontend: Angular, TypeScript
+Middleware: Node.js
+Backend: Java, Spring Boot
+Database: Oracle, JDBC, MyBatis
+Testing: JUnit, Mockito, Jasmine, Karma
+Deployment: AWS, Jenkins CI/CD
+Project Structure
+text
+TradeWatch/
+├── RoboAdvisor/
+├── backend/
+├── trade-middleware/
+├── tradewatch/
+├── data.sql
+├── tables.sql
+└── setup.txt
 
-## Description :
-Yargs helps you build interactive command line tools, by parsing arguments and generating an elegant user interface.
+Getting Started
 
-It gives you:
+Prerequisites: Node.js, npm, Java 21, Maven, Angular CLI, and Oracle Database.
 
-* commands and (grouped) options (`my-program.js serve --port=5000`).
-* a dynamically generated help menu based on your arguments.
+1. Clone the repository
+bash
+git clone https://github.com/deepesh0203/TradeWatch.git
+cd TradeWatch
 
-> <img width="400" src="/screen.png">
+2. Set up the database
 
-* bash-completion shortcuts for commands and options.
-* and [tons more](/docs/api.md).
+Configure your Oracle database and update the connection details in the backend configuration. Run tables.sql and data.sql to create and populate the tables.
 
-## Installation
+3. Run the backend
+bash
+cd backend
+./mvnw spring-boot:run
 
-Stable version:
-```bash
-npm i yargs
-```
+4. Run the frontend
 
-Bleeding edge version with the most recent features:
-```bash
-npm i yargs@next
-```
+Open another terminal:
 
-## Usage :
+bash
+cd tradewatch
+npm install
+ng serve
 
-### Simple Example
 
-```javascript
-#!/usr/bin/env node
-const {argv} = require('yargs')
+Open http://localhost:4200 in your browser.
 
-if (argv.ships > 3 && argv.distance < 53.5) {
-  console.log('Plunder more riffiwobbles!')
-} else {
-  console.log('Retreat from the xupptumblers!')
-}
-```
+5. Run other modules
 
-```bash
-$ ./plunder.js --ships=4 --distance=22
-Plunder more riffiwobbles!
+Set up and start the trade-middleware and RoboAdvisor modules using their respective configurations.
 
-$ ./plunder.js --ships 12 --distance 98.7
-Retreat from the xupptumblers!
-```
+Testing
 
-### Complex Example
+Used JUnit and Mockito for backend testing, and Jasmine and Karma for frontend testing.
 
-```javascript
-#!/usr/bin/env node
-require('yargs') // eslint-disable-line
-  .command('serve [port]', 'start the server', (yargs) => {
-    yargs
-      .positional('port', {
-        describe: 'port to bind on',
-        default: 5000
-      })
-  }, (argv) => {
-    if (argv.verbose) console.info(`start server on :${argv.port}`)
-    serve(argv.port)
-  })
-  .option('verbose', {
-    alias: 'v',
-    type: 'boolean',
-    description: 'Run with verbose logging'
-  })
-  .argv
-```
+What's the goal?
 
-Run the example above with `--help` to see the help for the application.
+The idea behind TradeWatch was to bring trading, portfolio management, and personalized investment suggestions into one application while getting hands-on experience with full-stack development, multi-tier architecture, testing, and deployment.
 
-## TypeScript
+Author: Deepesh Sudhan Arunachalam
 
-yargs has type definitions at [@types/yargs][type-definitions].
-
-```
-npm i @types/yargs --save-dev
-```
-
-See usage examples in [docs](/docs/typescript.md).
-
-## Webpack
-
-See usage examples of yargs with webpack in [docs](/docs/webpack.md).
-
-## Community :
-
-Having problems? want to contribute? join our [community slack](http://devtoolscommunity.herokuapp.com).
-
-## Documentation :
-
-### Table of Contents
-
-* [Yargs' API](/docs/api.md)
-* [Examples](/docs/examples.md)
-* [Parsing Tricks](/docs/tricks.md)
-  * [Stop the Parser](/docs/tricks.md#stop)
-  * [Negating Boolean Arguments](/docs/tricks.md#negate)
-  * [Numbers](/docs/tricks.md#numbers)
-  * [Arrays](/docs/tricks.md#arrays)
-  * [Objects](/docs/tricks.md#objects)
-  * [Quotes](/docs/tricks.md#quotes)
-* [Advanced Topics](/docs/advanced.md)
-  * [Composing Your App Using Commands](/docs/advanced.md#commands)
-  * [Building Configurable CLI Apps](/docs/advanced.md#configuration)
-  * [Customizing Yargs' Parser](/docs/advanced.md#customizing)
-* [Contributing](/contributing.md)
-
-[travis-url]: https://travis-ci.org/yargs/yargs
-[travis-image]: https://img.shields.io/travis/yargs/yargs/master.svg
-[npm-url]: https://www.npmjs.com/package/yargs
-[npm-image]: https://img.shields.io/npm/v/yargs.svg
-[standard-image]: https://img.shields.io/badge/code%20style-standard-brightgreen.svg
-[standard-url]: http://standardjs.com/
-[conventional-commits-image]: https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg
-[conventional-commits-url]: https://conventionalcommits.org/
-[slack-image]: http://devtoolscommunity.herokuapp.com/badge.svg
-[slack-url]: http://devtoolscommunity.herokuapp.com
-[type-definitions]: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/yargs
-[coverage-image]: https://img.shields.io/nycrc/yargs/yargs
-[coverage-url]: https://github.com/yargs/yargs/blob/master/.nycrc
+GitHub
